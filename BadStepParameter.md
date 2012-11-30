@@ -1,6 +1,6 @@
-## Bad step parameters end up as exceptions ===
+## Bad step parameters end up as exceptions
 
-### Running the test will show an error when you have a bad parameter for a step. Example: ====
+### Running the test will show an error when you have a bad parameter for a step. Example:
     |import|
     |org.givwenzen|
     
