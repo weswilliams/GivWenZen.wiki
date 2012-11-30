@@ -1,0 +1,7 @@
+# Help us build the [http://code.google.com/p/givwenzen/ GivWenZen] community =
+
+ * [http://groups.google.com/group/givwenzen_user User group]
+ * [http://groups.google.com/group/givwenzen_developer Developer group]
+ * [http://code.google.com/p/givwenzen/issues/list Issues tracker]
+
+We want to hear from you but please check [http://groups.google.com/group/givwenzen_user previous posts] and the  [http://code.google.com/p/givwenzen/wiki/GettingStarted Wiki]
