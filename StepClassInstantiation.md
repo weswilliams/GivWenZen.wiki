@@ -16,7 +16,9 @@ Implement the method:
     InstantiationState instantiate(Class markedClass, Object parameter)
 
 If the step Class that is passed in as the first parameter can be created using your custom strategy then create and return the object in an instance of the {{{org.givwenzen.annotations.InstantiationState}}} interface (see {{{org.givwenzen.annotations.DefaultInstantiationState}}}).  If it cannot be created by your strategy then return {{{org.givwenzen.annotations.DefaultInstantiationState.UNINSTANTIATED}}}.
+
 ----
+
 To use this custom implementation you must create the {{{org.givwenzen.GivWenZenExecutor}}} using the {{{org.givwenzen.GivWenZenExecutorCreator}}} telling it what your custom instantiation object(s) is/are:
 
     GivWenZenExecutor executor = GivWenZenExecutorCreator.instance()
