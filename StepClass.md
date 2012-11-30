@@ -1,4 +1,4 @@
-=== How to create a step class ===
+## How to create a step class
 
 Step Classes are plain old java classes (POJOs) that are annotated with {{{org.givwenzen.DomainSteps}}}
 
