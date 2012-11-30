@@ -6,9 +6,9 @@ Like [SliM](http://fitnesse.org/FitNesse.UserGuide.SliM) the step executor will 
 
 By default [editors](http://java.sun.com/j2se/1.5.0/docs/api/java/beans/PropertyEditor.html property) can be in the same package as the object type or in the {{{bdd.parse}}} package.  
 
-==== See: ====
+### See:
 
-BadStepParameter
+[[BadStepParameter]]
 
 http://fitnesse.org/FitNesse.UserGuide.SliM.CustomTypes
 
