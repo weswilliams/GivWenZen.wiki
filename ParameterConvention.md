@@ -1,6 +1,6 @@
 === How are parameter converted to types ===
 
-You can use custom types in your [step method][[StepMethod]] parameters.
+You can use custom types in your [[step method]StepMethod]] parameters.
 
 Like [SliM](http://fitnesse.org/FitNesse.UserGuide.SliM) the step executor will use a [PropertyEditor](http://java.sun.com/j2se/1.5.0/docs/api/java/beans/PropertyEditor.html).
 
