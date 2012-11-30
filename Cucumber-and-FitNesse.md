@@ -10,4 +10,4 @@ GivWenZen does not have features at this point.  Since I originally wanted to us
 GivWenZen does not have the idea of a scenario at this point.  If you use it with [FitNesse](http://fitnesse.org/) the closest idea to a is a test page.  I try to organize such that each test page contains a single scenario.  Each page can have a [SetUp](http://fitnesse.org/FitNesse.UserGuide.SpecialPages) and [TearDown](http://fitnesse.org/FitNesse.UserGuide.SpecialPages) page similar to a scenario in Cucumber.
 
 ### [Cucumber Tags](http://wiki.github.com/aslakhellesoy/cucumber/tags)
-[http://code.google.com/p/givwenzen GivWenZen] does not have the idea of a tag at this point.  If you use it with [FitNesse](http://fitnesse.org/) you can use the [FitNesse](http://fitnesse.org/) built tag support found in the properties of a page.
+GivWenZen does not have the idea of a tag at this point.  If you use it with [FitNesse](http://fitnesse.org/) you can use the [FitNesse](http://fitnesse.org/) built tag support found in the properties of a page.
