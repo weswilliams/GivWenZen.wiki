@@ -22,11 +22,11 @@
     | when | the date changes to tomorrow  |
     | then | a notification exists indicating the ToDo is due |
 ### 5) Create the [StepClass step class] and [StepMethod methods] like the class below ===
-    package bdd.steps;
+```java
+package bdd.steps;
     
-    @DomainSteps
-    public class ExampleSteps {
-    
+@DomainSteps
+public class ExampleSteps {    
       @DomainStep( “a ToDo item is due (.*)” )
       public void createToDoWithDueDateOf(String date) {
         // do something
@@ -41,9 +41,8 @@
       public boolean verifyNotificationExistsForDueToDo() {
         // do something
         return false;
-      }
-    
-    }
+      }    
+}
 
 ### 6) Run the test
 
