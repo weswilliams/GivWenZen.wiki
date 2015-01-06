@@ -43,6 +43,7 @@ public class ExampleSteps {
         return false;
       }    
 }
+```
 
 ### 6) Run the test
 
