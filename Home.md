@@ -1,6 +1,6 @@
 # Getting started with GivWenZen
 
-### 1) Download the zip with the full project and unzip it into a directory. Go to <http://code.google.com/p/givwenzen/downloads/list>
+### 1) Clone this repo and run mvn clean install to get the jars and dependencies. Zip files are not created and uploaded, however the capability still exists in the ant build, run ant build.givwenzen zip
 
 ### 2) Go to a command line and cd to the directory you unzipped the files to and run 
 
