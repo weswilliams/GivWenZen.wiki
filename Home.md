@@ -1,4 +1,4 @@
-New
+# New
 * 1.04 release - Merged and fixed pull requests to update fitnesse and several other dependencies
 
 # Getting started with GivWenZen
