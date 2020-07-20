@@ -1,3 +1,6 @@
+New
+* 1.04 release - Merged and fixed pull requests to update fitnesse and several other dependencies
+
 # Getting started with GivWenZen
 
 ### 1) Clone this repo and run mvn clean install to get the jars and dependencies. Zip files are not created and uploaded, however the capability still exists in the ant build, run ant build.givwenzen zip
