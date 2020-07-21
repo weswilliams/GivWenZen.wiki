@@ -1,9 +1,10 @@
 # New
+* 1.05 release - complete dependency update to latest stable versions
 * 1.04 release - Merged and fixed pull requests to update fitnesse and several other dependencies
 
 # Getting started with GivWenZen
 
-### 1) Clone this repo and run mvn clean install to get the jars and dependencies. https://github.com/weswilliams/GivWenZen/releases/tag/1.04
+### 1) Clone this repo and run mvn clean install to get the jars and dependencies or download the release zip https://github.com/weswilliams/GivWenZen/releases/tag/1.05
 
 ### 2) Go to a command line and cd to the directory you unzipped the files to and run 
 
